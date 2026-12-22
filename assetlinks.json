@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.netlify.frolicking_platypus_e89eab.twa",
+        "sha256_cert_fingerprints": ["AD:37:2A:3E:2F:D3:3A:9A:A4:2E:23:26:D2:2B:AC:A8:E2:56:C2:C7:7F:1B:06:A1:66:2E:79:54:61:42:63:E3"]
+      }
+    }]
